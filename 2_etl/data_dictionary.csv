@@ -1,0 +1,20 @@
+column,type,source_column,description,cleaning_notes
+main_branch,text,MainBranch,Professional coding status,No changes
+employment,text,Employment,Employment status,Filtered to 'Employed' only
+remote_work,text,RemoteWork,Work arrangement,No changes
+ed_level,text,EdLevel,Highest education level,Mapped to 5 categories
+years_code,float,YearsCode,Total years coding,Already numeric in 2025
+work_exp,float,WorkExp,Years of professional work experience,Already numeric in 2025
+dev_type,text,DevType,Developer role(s),No changes
+org_size,text,OrgSize,Organization size,No changes
+country,text,Country,Respondent country,"Top 20 kept, rest -> 'Other'"
+age,text,Age,Respondent age range,No changes
+languages,text,LanguageHaveWorkedWith,Languages used (semicolon-sep),No changes; exploded into dev_languages table
+frameworks,text,WebframeHaveWorkedWith,Web frameworks used (semicolon-sep),No changes; exploded into dev_frameworks table
+databases,text,DatabaseHaveWorkedWith,Databases used (semicolon-sep),No changes
+platforms,text,PlatformHaveWorkedWith,Cloud platforms used (semicolon-sep),No changes
+ai_select,text,AISelect,Uses AI in dev process,No changes
+ai_sent,text,AISent,Sentiment toward AI tools,No changes
+job_sat,float,JobSat,Job satisfaction (0-10 scale),Numeric in 2025
+converted_comp_yearly,float,ConvertedCompYearly,Annual salary in USD,Filtered to $1K-$500K range
+salary_bracket,text,(derived),Binned salary,"<50K, 50-100K, 100-150K, 150K+"
